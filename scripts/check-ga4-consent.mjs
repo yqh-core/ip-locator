@@ -21,7 +21,8 @@ for (const [label, pattern] of [
   ['mobile consent prompt has a dedicated responsive marker', /data-dd-consent-prompt/],
   ['mobile consent prompt compacts at 640px', /max-width:640px/],
   ['mobile consent choices remain side by side', /flex-wrap:nowrap/],
-  ['mobile consent controls retain a readable minimum target height', /min-height:36px/],
+  ['mobile consent controls meet the 44px minimum target height', /min-height:44px/],
+  ['saved-state Privacy choices control has a 44px minimum target height', /manage\.style\.cssText[\s\S]*?min-height:44px/],
 ]) if (!pattern.test(consentScript)) failures.push('analytics-consent.js: ' + label);
 
 for (const file of htmlFiles) {
